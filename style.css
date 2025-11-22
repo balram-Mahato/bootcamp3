@@ -1,0 +1,67 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: #e8f353;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding-left: 30px;
+    padding-right: 20px;
+}
+.logoDiv{
+    display: flex;
+    justify-content:space-between ;
+    gap: 10px;
+}
+.logoDiv img{
+    height:40px;
+}
+.navLink a{
+text-decoration:none;
+font-size: 15px;
+padding-left: 15px;
+}
+.navBtn button{
+    border:none;
+    background-color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-width: 2;
+    border-style: solid;
+    border-color: blue;
+    border-radius: 50px;
+}
+.navBtn a{
+    background-color: blue;
+    color: beige;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+.info{
+    display:flex;
+    padding-bottom: 30px;
+}
+.heroHeading{
+    width: 600px;
+}
+.heroImg{
+    width:1950px;
+    overflow:hidden;
+    border-radius: 50px;
+    height: 500px;
+    
+}
+.Hero{
+    padding:20px 30px;
+    background-color: lightgreen;
+}
+.webInfo p{
+padding: 20px;
+}
